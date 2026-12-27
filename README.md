@@ -1,6 +1,6 @@
 # LLM Gateway with Fallback Routing
 
-This is a standalone Python edition. All support modules for this project are included. Extract the entire ZIP before starting.
+This is a standalone Python edition. All support modules for this project are included. Clone this repository or download it using GitHub’s Code menu. All source files and folders are tracked directly in the repository.
 
 ## Start on your laptop
 
@@ -12,7 +12,7 @@ The local demo works without provider credentials. Keep this single-user project
 
 ## Learn and test
 
-See the [project notes](gateway/README.md) for the architecture and examples. From the extracted folder with the virtual environment activated, run the following.
+See the [project notes](gateway/README.md) for the architecture and examples. From the repository folder with the virtual environment activated, run the following.
 
 ```bash
 python -m unittest discover -v
